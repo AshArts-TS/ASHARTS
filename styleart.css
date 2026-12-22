@@ -1,0 +1,43 @@
+img {
+    width: 300px;
+}
+body {
+    text-align: center;
+    background: rgb(11, 0, 14);
+    color: rgb(249, 221, 255);
+    font-family: "Lexend", sans-serif;
+}
+
+p {
+    font-weight: bolder;
+}
+
+.lexend {
+  font-family: "Lexend", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+a {
+  color: rgb(249, 221, 255);
+}
+
+a:visited {
+  color: #d261f5;
+    font-family: "Lexend", sans-serif
+}
+
+a:focus {
+  text-decoration: none;
+  background: #9819ff;
+}
+
+a:hover {
+  text-decoration: none;
+  background: #9819ff;
+}
+
+a:active {
+  background: #6900ff;
+  color: #edd8ff;
+}
