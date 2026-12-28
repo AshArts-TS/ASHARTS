@@ -1,0 +1,14 @@
+img {
+    width: 300px;
+    text-align: left
+}
+body {
+    text-align: center;
+    background: rgb(216, 216, 216);
+    color: rgb(0, 12, 22);
+    font-family: "Arial", sans-serif;
+}
+
+p {
+    font-weight: bolder;
+}

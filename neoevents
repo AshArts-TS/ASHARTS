@@ -1,0 +1,41 @@
+<!DOCTYPE Html>
+<html>
+    <head>
+        <link rel="stylesheet" href="neoevent.css" />
+        <link rel="icon" type="image/png" href="favaicon.png">
+        <title> NEOEVENTS </title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+
+    </head>
+    <body>
+        <h1>NEO-EVENTS</h1>
+        <p>Making and running events all throughout Neo-TO. Sponsored by the City of Neo-TO</p>
+<hr>
+
+        <h2>Open Mic Night on the Eastside</h2>
+        <img src="OPENMICNIGHT.png">
+        <p>Come join us on the Eastside for our open mic night! Good vibes, great singing, all for free! Food is being provided by Crown Pizza</p>
+        <p>DATE: TBD | TIME: 8:30pm | LOCATION: EASTBYEAST (190 Concert RD)</p>
+<hr>
+
+        <h2>Eastside Smackdown!</h2>
+        <img src="EASTSIDESMACKDOWN.png">
+        <p>BEAT | EAT | WIN</p>
+        <p>Join us for the Eastside Smackdown at Crown Pizza Oct 10th. Compete at Eastside Smackdown for a chance to win free food for life!</p>
+        <p>DATE: Oct 10th | TIME: 5:50pm | LOCATION: Crown Pizza (237 King Street)</p>
+<hr>
+
+        <h2>Art Takeover</h2>
+        <img src="ARTTAKEOVER.png">
+        <P>Join us for the monthly art takeover of Neo-TO! Draw, Paint, or spray and keep it there for all to see! Make art on the walls, leave your mark! This months area is Eastside.</P>
+        <p>DATE: Dec 31st | TIME: 10:00AM | LOCATION: King Street Alley (000 King Street)</p>
+<hr>
+        <p>All events are run by fellow Neo-TO Citizens, if you want to run one email us at [CONTENT_NOT_FOUND]</p>
+        <p>[ERROR:UFNZUkVOV0FUQ0hFU1lPVTwqPg==]</p>
+        <p>[ERROR:Tk9USElOR1RPU0VFSEVBUg==]</p>
+        <p>[ERROR:R0VOVFVXQVpIM1Iz]</p>
+        <p>neo-to.com</p>
+    </body>
+</html>

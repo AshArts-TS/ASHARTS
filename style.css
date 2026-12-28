@@ -1,5 +1,5 @@
 img {
-    width: 200px;
+    width: 295px;
 }
 body {
     text-align: center;
@@ -40,4 +40,20 @@ a:hover {
 a:active {
   background: #6900ff;
   color: #edd8ff;
+}
+
+.card {
+  /* Add shadows to create the "card" effect */
+  box-shadow: 0 4px 8px 0 rgba(251, 134, 255, 0.2);
+  transition: 0.3s;
+}
+
+/* On mouse-over, add a deeper shadow */
+.card:hover {
+  box-shadow: 0 8px 16px 0 rgba(210, 97, 245, 0.2);
+}
+
+/* Add some padding inside the card container */
+.container {
+  padding: 2px 16px;
 }
